@@ -1,0 +1,18 @@
+{
+  "check_interval_seconds": 60,
+  "cooldown_minutes": 15,
+  "disk_mount_point": "/",
+  "thresholds": {
+    "cpu_percent": 90,
+    "memory_percent": 85,
+    "disk_percent": 90
+  },
+  "monitor_processes": [
+    "java",
+    "mysqld"
+  ],
+  "notifier": {
+    "type": "discord",
+    "webhook_url": "https://discord.com/api/webhooks/..."
+  }
+}
